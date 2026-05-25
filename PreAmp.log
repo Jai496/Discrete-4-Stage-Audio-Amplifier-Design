@@ -1,0 +1,15 @@
+LTspice 24.1.9 for Windows
+Circuit: C:\Users\jaisr\OneDrive\Desktop\S26-Courses\EW2\P1\Final_Ckt_Table4\PreAmp.net
+Start Time: Thu Mar  5 23:23:32 2026
+solver = Normal
+Maximum thread count: 22
+tnom = 27
+temp = 27
+method = modified trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.216 seconds.
+
+Files loaded:
+C:\Users\jaisr\OneDrive\Desktop\S26-Courses\EW2\P1\Final_Ckt_Table4\PreAmp.net
+C:\Users\jaisr\AppData\Local\LTspice\lib\cmp\standard.bjt
+

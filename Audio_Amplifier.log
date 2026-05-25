@@ -1,0 +1,48 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\HP\Downloads\Project_1\Audio_Amplifier.net
+Start Time: Tue Jan 20 19:20:15 2026
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.121 seconds.
+
+Files loaded:
+C:\Users\HP\Downloads\Project_1\Audio_Amplifier.net
+C:\Users\HP\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\HP\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\HP\OneDrive\Documents\LTspice\tip31a.lib
+C:\Users\HP\OneDrive\Documents\LTspice\tip32a.lib
+C:\Users\HP\OneDrive\Documents\LTspice\UA741.301
+
+Fourier components of V(n006)
+N-Period=10
+DC component:0.134113
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 1.000e+03	 4.388e+00	 1.000e+00	   89.91°	    0.00°
+    2   	 2.000e+03	 2.804e-01	 6.391e-02	 -179.75°	 -269.66°
+    3   	 3.000e+03	 8.139e-02	 1.855e-02	   89.61°	   -0.30°
+    4   	 4.000e+03	 1.795e-02	 4.091e-03	    5.15°	  -84.76°
+    5   	 5.000e+03	 8.318e-03	 1.896e-03	 -100.02°	 -189.93°
+    6   	 6.000e+03	 4.959e-03	 1.130e-03	   -8.19°	  -98.10°
+    7   	 7.000e+03	 1.506e-03	 3.432e-04	   94.83°	    4.92°
+    8   	 8.000e+03	 2.302e-03	 5.246e-04	 -176.30°	 -266.21°
+    9   	 9.000e+03	 3.250e-03	 7.407e-04	  -93.26°	 -183.17°
+   10   	 1.000e+04	 3.227e-03	 7.354e-04	    6.81°	  -83.10°
+   11   	 1.100e+04	 1.938e-03	 4.416e-04	   89.73°	   -0.18°
+   12   	 1.200e+04	 1.857e-03	 4.233e-04	 -175.51°	 -265.42°
+   13   	 1.300e+04	 1.728e-03	 3.937e-04	  -95.41°	 -185.32°
+   14   	 1.400e+04	 1.815e-03	 4.138e-04	    1.29°	  -88.62°
+   15   	 1.500e+04	 1.430e-03	 3.260e-04	   78.46°	  -11.45°
+   16   	 1.600e+04	 1.102e-03	 2.512e-04	  173.07°	   83.16°
+   17   	 1.700e+04	 9.165e-04	 2.089e-04	 -108.45°	 -198.36°
+   18   	 1.800e+04	 7.421e-04	 1.691e-04	   11.70°	  -78.21°
+   19   	 1.900e+04	 4.754e-04	 1.084e-04	   78.95°	  -10.96°
+   20   	 2.000e+04	 3.292e-04	 7.502e-05	 -171.51°	 -261.42°
+Partial Harmonic Distortion: 6.672580%
+Total Harmonic Distortion:   6.678287%
+
