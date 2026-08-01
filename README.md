@@ -131,6 +131,3 @@ Testing included:
 ## Author
 
 **Jai Srikar Medarametla**
-
-B.Tech, Electronics and Communication Engineering  
-International Institute of Information Technology, Hyderabad
