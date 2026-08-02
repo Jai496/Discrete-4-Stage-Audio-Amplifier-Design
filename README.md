@@ -1,3 +1,9 @@
+## Authors
+
+**Jai Srikar Medarametla**
+
+**G Nischal**
+
 # Discrete 4-Stage Audio Amplifier
 
 A fully discrete four-stage BJT audio amplifier designed, simulated, analyzed, and physically implemented to amplify low-amplitude audio signals (5–10 mV) and drive an 8–10 Ω speaker.
@@ -128,6 +134,3 @@ Testing included:
 - Digital Multimeter
 
 
-## Author
-
-**Jai Srikar Medarametla**
